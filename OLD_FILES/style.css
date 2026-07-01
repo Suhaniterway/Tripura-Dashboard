@@ -1,0 +1,240 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.dashboard-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 5px 5px 0 0;
+    transition: background 0.3s;
+}
+
+.tab-button:hover {
+    background: #0056b3;
+}
+
+.tab-button.active {
+    background: #0056b3;
+}
+
+.tab-content {
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+    background: #fafafa;
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
+}
+body {
+font-family: Arial;
+background: linear-gradient(135deg,#e8d9d3,#cbb3a7);
+margin:0;
+}
+.container{width:90%;margin:auto;padding:20px;}
+.center{text-align:center;margin-top:100px;}
+select,button{padding:12px;margin:5px;width:220px;}
+.acc-btn{width:100%;padding:14px;background:#1c1c1c;color:#fff;border:none;margin:8px 0;text-align:left;font-size:16px;cursor:pointer;}
+/* ICON DEFAULT */
+.tab-icon{
+    width:50px;
+    height:50px;
+    margin-bottom:12px;
+    transition: transform 0.3s ease;
+}
+
+/* ICON ANIMATION ON CARD HOVER */
+.card:hover .tab-icon{
+    transform: translateY(-6px) scale(1.1);
+}
+.card{
+    transition: transform 0.3s ease;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.top-header {
+    background: #8b1d1d;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 45px;
+    margin-right: 10px;
+}
+
+.main-container {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+.left-panel {
+    width: 20%;
+    background: #6d8f3a;
+    color: white;
+    padding: 10px;
+}
+
+.left-panel label {
+    display: block;
+    margin: 8px 0;
+}
+
+.btn-group {
+    margin-top: 15px;
+}
+
+.btn-group button {
+    width: 48%;
+    padding: 6px;
+    margin: 2px 0;
+}
+
+.center-panel {
+    width: 60%;
+    background: white;
+    padding: 10px;
+}
+
+.right-panel {
+    width: 20%;
+    background: #e2c1a4;
+    padding: 10px;
+}
+
+.option {
+    background: #caa27a;
+    padding: 8px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.option.active {
+    background: #8b1d1d;
+    color: white;
+}
+
+/* FIX NAVBAR CLICK ISSUE */
+.top-nav {
+    position: relative;
+    z-index: 9999;
+}
+
+.top-nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 10px 20px;
+}
+
+.top-nav ul li {
+    margin-right: 25px;
+}
+
+.top-nav ul li a {
+    color: #cfe9ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.top-nav ul li a:hover {
+    text-decoration: underline;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg,#6b2e2e,#2b1d1d);
+}
+
+.login-box {
+    width: 350px;
+    background: #111;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 120px auto;
+    color: #fff;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    background: #222;
+    color: #fff;
+    border: 1px solid #f4c430;
+}
+
+.login-box button {
+    background: #f4c430;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background: #111;
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #f4c430;
+    text-align: center;
+}
+
+.btn {
+    background: #f4c430;
+    padding: 8px 20px;
+    text-decoration: none;
+    color: #000;
+    border-radius: 5px;
+}
+
